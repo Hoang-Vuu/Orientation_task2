@@ -1,5 +1,3 @@
-package PACKAGE_NAME;
-
 public class Test {
     public static void main(String[] args) {
         EventList el = new EventList();
