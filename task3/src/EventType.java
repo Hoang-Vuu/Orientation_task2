@@ -1,4 +1,20 @@
-package PACKAGE_NAME;
+import java.util.*;
+
+public enum EventType {
+    ARRIVAL,
+    EXIT
+}
+
+class Event implements Comparable<Event> {
+    private final String name;
+    private final int time;
+    private final EventType type;
+
+    public Event(String name, int time, EventType type) {
+        this.name = name;
+        this.time = time;
+        this.type = type;
+    }
 
     public int getTime() {
         return time;
