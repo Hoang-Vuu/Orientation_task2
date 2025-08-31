@@ -12,3 +12,8 @@ public class Test {
 
         Event next = el.getNext();
         System.out.println("\nNext event processed: " + next);
+
+        System.out.println("\nRemaining events in time order:");
+        el.printOrdered();
+    }
+}
